@@ -4,6 +4,12 @@
 
 1. Instalar o TypeScript e o ts-node (só precisa fazer uma vez):
 ```
+npm init -y
+
+npm install typescript ts-node
+
+npx tsc --init
+
 npm install -g ts-node typescript
 ```
 
