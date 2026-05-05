@@ -1,0 +1,12 @@
+{
+  "name": "biblioteca",
+  "version": "1.0.0",
+  "description": "Sistema de Gerenciamento de Biblioteca - Exercício TypeScript",
+  "scripts": {
+    "start": "npx ts-node src/biblioteca.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}
