@@ -1,75 +1,42 @@
-# 📚 Sistema de Gerenciamento de Biblioteca
+# Sistema de Gerenciamento de Biblioteca
 
-Exercício 1 – Disciplina de Programação Orientada a Objetos com TypeScript
+## Como executar
 
----
-
-## 📋 Descrição
-
-Este programa simula o gerenciamento de uma biblioteca pública.
-Ele permite cadastrar livros, registrar empréstimos e consultar a disponibilidade de cada livro.
-
----
-
-## 🗂️ Estrutura do Projeto
-
+1. Instalar o TypeScript e o ts-node (só precisa fazer uma vez):
 ```
-biblioteca/
-├── src/
-│   └── biblioteca.ts   ← Código principal
-├── package.json
-├── tsconfig.json
-└── README.md           ← Este arquivo
+npm install -g ts-node typescript
+```
+
+2. Rodar o programa:
+```
+ts-node biblioteca.ts
 ```
 
 ---
 
-## ▶️ Como executar
+## O que o programa faz
 
-### Pré-requisitos
-- Node.js instalado (versão 16 ou superior)
-- npm instalado (já vem com o Node.js)
+Ao rodar, aparece um menu no terminal:
 
-### Passo a passo
-
-1. Instale as dependências:
-```bash
-npm install
+```
+=== MENU ===
+1 - Cadastrar livro
+2 - Emprestar livro
+3 - Consultar disponibilidade
+4 - Listar todos os livros
+0 - Sair
 ```
 
-2. Compile e execute o programa:
-```bash
-npm start
-```
+- **Opção 1:** Digita o título e o autor, o código é gerado automaticamente.
+- **Opção 2:** Mostra o acervo e pede o código do livro para emprestar.
+- **Opção 3:** Mostra o acervo e pede o código para ver se está disponível ou emprestado.
+- **Opção 4:** Lista todos os livros com o status de cada um.
+- **Opção 0:** Encerra o programa.
 
 ---
 
-## 🧪 Testes realizados
+## Estrutura do código
 
-O programa executa automaticamente os seguintes testes:
-
-### 1. Cadastro de livros
-- Criação de 3 livros com a classe `Livro`
-- Adição ao acervo com `adicionarLivro()`
-
-### 2. Registro de empréstimo
-- Empréstimo do livro de código 1 ✅
-- Tentativa de emprestar o mesmo livro novamente (aviso de já emprestado) ⚠️
-- Tentativa de emprestar livro inexistente (erro tratado) ❌
-
-### 3. Consulta de disponibilidade
-- Livro 1 → indisponível (foi emprestado)
-- Livro 2 → disponível
-- Código 50 → erro tratado com `try/catch`
-
----
-
-## 💡 Conceitos utilizados
-
-| Conceito          | Onde foi usado                          |
-|-------------------|-----------------------------------------|
-| Classes           | `Livro` e `Biblioteca`                  |
-| Modificador `private` | Propriedade `acervo` da Biblioteca  |
-| Tipagem estática  | Em todos os parâmetros e retornos       |
-| Tratamento de erro | `try/catch` nas consultas              |
-| Funções           | `cadastrarLivros`, `realizarEmprestimo`, `verificarDisponibilidade` |
+- **Classe Livro:** representa um livro com código, título, autor e disponibilidade.
+- **Classe Biblioteca:** gerencia o acervo com os métodos de cadastrar, emprestar, consultar e listar.
+- **Função main:** controla o menu e lê o que o usuário digita no terminal.
